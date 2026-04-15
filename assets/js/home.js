@@ -2,9 +2,9 @@
    HOME PAGE JAVASCRIPT
    ============================================ */
 
-// Email link protection — change these to your email
+// Email link protection
 const user = "your.email";
-const domain = "gmail.com";
+const domain = "yourdomain.com";
 const link = document.getElementById("email-link");
 
 if (link) {

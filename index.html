@@ -3,36 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Your Name">
+    <meta property="og:description" content="Your one-line description here.">
+    <meta property="og:image" content="https://yourusername.github.io/assets/images/personal/your-photo.jpeg">
+    <meta property="og:url" content="https://yourusername.github.io/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://yourusername.github.io/assets/images/personal/your-photo.jpeg">
     <title>Your Name | Portfolio</title>
 
-    <!-- Favicons — replace with your own -->
     <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 
-    <!-- Stylesheets -->
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="assets/css/home.css">
 </head>
 
 <body>
-    <!-- Navigation -->
     <nav>
         <div class="nav-content">
-            <a href="index.html" class="nav-logo">Your Name</a>
+            <a href="/" class="nav-logo">Your Name</a>
             <div class="nav-links">
-                <a href="index.html" class="active">Home</a>
-                <a href="resume.html">Resume</a>
-                <a href="projects.html">Projects</a>
-                <a href="notes.html">Notes</a>
+                <a href="/" class="active">Home</a>
+                <a href="/resume">Resume</a>
+                <a href="/projects">Projects</a>
+                <a href="/notes">Notes</a>
             </div>
         </div>
     </nav>
 
-    <!-- Page Loader -->
     <div class="page-loader" id="pageLoader">
         <div class="loader-content">
             <div class="loader-spinner"></div>
@@ -40,11 +44,9 @@
         </div>
     </div>
 
-    <!-- Scroll Progress Indicator -->
     <div class="scroll-progress"></div>
 
     <div class="container">
-        <!-- Hero Section -->
         <section class="hero">
             <div class="hero-content">
 
@@ -60,32 +62,6 @@
                         Add a second paragraph about your interests outside of work or school. This helps make the page feel personal and gives visitors something to remember you by.
                     </p>
 
-                    <!-- Quote Section — add, remove, or change quotes as you like -->
-                    <div class="quote-container">
-                        <div class="quote-wrapper" id="quoteWrapper">
-
-                            <div class="quote-item active">
-                                <div class="quote-mark-open">"</div>
-                                <p class="quote-text">Real change, enduring change, happens one step at a time.</p>
-                                <p class="quote-author">Ruth Bader Ginsburg</p>
-                            </div>
-
-                            <div class="quote-item">
-                                <div class="quote-mark-open">"</div>
-                                <p class="quote-text">Nothing in life is to be feared, it is only to be understood.</p>
-                                <p class="quote-author">Marie Curie</p>
-                            </div>
-
-                            <div class="quote-item">
-                                <div class="quote-mark-open">"</div>
-                                <p class="quote-text">Millionaires don't use astrology. Billionaires do.</p>
-                                <p class="quote-author">J.P. Morgan</p>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!-- Contact Links -->
                     <div class="contact-links">
                         <a href="#" id="email-link" aria-label="Email">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -93,6 +69,7 @@
                             </svg>
                             Email
                         </a>
+                        <noscript>Enable JavaScript to see email</noscript>
 
                         <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub Profile">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -108,13 +85,36 @@
                             LinkedIn
                         </a>
                     </div>
+
                 </div>
 
                 <div class="hero-right">
-                    <!-- Replace with your photo — drop it in assets/images/personal/ -->
-                    <img src="assets/images/personal/placeholder-photo.svg" alt="Your Photo" class="profile-photo" style="background:#f0eded;border:2px dashed rgba(125,30,62,0.15);">
+                    <!-- Replace with your photo — drop it in assets/images/personal/ and update the src -->
+                    <img src="assets/images/personal/your-photo.jpeg" alt="Your Name" class="profile-photo">
                 </div>
 
+            </div>
+        </section>
+
+        <section class="quote-section" id="quoteSection">
+            <div class="quote-container" id="quoteContainer">
+                <div class="quote-wrapper" id="quoteWrapper">
+                    <div class="quote-item active">
+                        <div class="quote-mark-open">"</div>
+                        <p class="quote-text">Nothing in life is to be feared, it is only to be understood.</p>
+                        <p class="quote-author">Marie Curie</p>
+                    </div>
+                    <div class="quote-item">
+                        <div class="quote-mark-open">"</div>
+                        <p class="quote-text">Real change, enduring change, happens one step at a time.</p>
+                        <p class="quote-author">Ruth Bader Ginsburg</p>
+                    </div>
+                    <div class="quote-item">
+                        <div class="quote-mark-open">"</div>
+                        <p class="quote-text">Nothing works unless you do.</p>
+                        <p class="quote-author">Maya Angelou</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -123,12 +123,24 @@
         </footer>
     </div>
 
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
-    <!-- Scripts -->
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/dark-mode.js"></script>
     <script src="assets/js/home.js"></script>
     <script src="assets/js/quotes.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var qs = document.getElementById('quoteSection');
+            if (!qs) return;
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) { qs.classList.add('visible'); }
+                });
+            }, { threshold: 0.2 });
+            observer.observe(qs);
+        });
+    </script>
 </body>
 </html>

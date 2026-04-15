@@ -40,24 +40,24 @@
     <div class="container">
         <article>
             <header class="note-header">
-                <a href="/notes" class="back-link">&larr; Notes</a>
+                <a href="/notes" class="back-link">← Notes</a>
                 <div class="note-meta">
                     <span class="note-tag">Guide</span>
                     <span class="note-date">Month Year</span>
                 </div>
-                <h1>Your First Note Title</h1>
+                <h1>Your Note Title</h1>
             </header>
 
             <div class="note-body">
 
                 <p>
-                    This is an example note page. Replace this content with your own writing. Notes are a good place for tutorials, reflections, project deep-dives, or anything you want to share.
+                    This is an example note page. Replace this content with your own writing. Notes are a good place for tutorials, reflections, project write-ups, reading lists, or anything you want to share.
                 </p>
 
                 <h2>Section heading</h2>
 
                 <p>
-                    Use <code>h2</code> tags for major sections and <code>h3</code> for subsections. The styling is already set up to look good with the rest of the site.
+                    Use <code>h2</code> for major sections and <code>h3</code> for subsections. The styling is already handled — just write.
                 </p>
 
                 <h3>Subsection</h3>
@@ -74,10 +74,10 @@
                     Inline <code>code</code> works too. Links look <a href="#">like this</a>. Keep your writing casual and direct — these are notes, not academic papers.
                 </p>
 
-                <h2>Another section</h2>
+                <h2>Adding more notes</h2>
 
                 <p>
-                    To create a new note, copy this file, rename it, and update the content. Then add a card for it on <code>notes.html</code>. That's it.
+                    To create a new note, copy this folder, rename it, and update the content. Then add a card for it in <code>notes/index.html</code> inside <code>.notes-grid</code>. That's it — no build step, no CMS.
                 </p>
 
             </div>
@@ -88,8 +88,10 @@
         </footer>
     </div>
 
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
     <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/dark-mode.js"></script>
 </body>
 </html>

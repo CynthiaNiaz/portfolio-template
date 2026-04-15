@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Notes | Your Name">
+    <meta property="og:url" content="https://yourusername.github.io/notes">
+    <meta property="og:type" content="website">
     <title>Notes | Your Name</title>
 
     <link rel="icon" type="image/x-icon" href="../assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,115 +42,90 @@
         </div>
     </nav>
 
-    <div class="container">
-        <div class="page-intro">
+    <div class="notes-wrap">
+
+        <div class="notes-header">
             <h1>Notes</h1>
         </div>
 
-        <section>
-            <div class="notes-grid">
+        <div class="notes-grid">
 
-                <!-- Featured note (spans 2 columns) -->
-                <a href="/notes/example-note" class="note-card featured">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Guide</span>
-                            <span class="note-date">February 2026</span>
-                        </div>
-                        <h3 class="note-title">Getting Started with This Template</h3>
+            <!-- Featured note — spans 2 columns. Replace href and content with your own. -->
+            <a href="/notes/example-note" class="note-card featured">
+                <div class="note-top">
+                    <div class="note-header">
+                        <span class="note-tag">Guide</span>
+                        <span class="note-date">Month Year</span>
                     </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">A walkthrough of the file structure, how to customize colors and fonts, and how to deploy your site on GitHub Pages in minutes.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">01</span>
-                </a>
+                    <h3 class="note-title">Your First Featured Note</h3>
+                </div>
+                <div class="note-bottom">
+                    <p class="note-preview">A short description of what this note covers. Keep it to one or two sentences — just enough to tell the reader what they'll find.</p>
+                    <span class="note-read">Read →</span>
+                </div>
+                <span class="note-number">01</span>
+            </a>
 
-                <a href="#" class="note-card">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Code</span>
-                            <span class="note-date">January 2026</span>
-                        </div>
-                        <h3 class="note-title">Things I Wish I Knew Before My First Internship</h3>
+            <!-- Regular note — square card -->
+            <a href="#" class="note-card">
+                <div class="note-top">
+                    <div class="note-header">
+                        <span class="note-tag">Category</span>
+                        <span class="note-date">Month Year</span>
                     </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">What actually mattered, what didn't, and what I'd do differently.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">02</span>
-                </a>
+                    <h3 class="note-title">A Second Note</h3>
+                </div>
+                <div class="note-bottom">
+                    <p class="note-preview">Short description here.</p>
+                    <span class="note-read">Read →</span>
+                </div>
+                <span class="note-number">02</span>
+            </a>
 
-                <a href="#" class="note-card">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Tutorial</span>
-                            <span class="note-date">December 2025</span>
-                        </div>
-                        <h3 class="note-title">A Beginner's Guide to Git</h3>
+            <!-- Regular note -->
+            <a href="#" class="note-card">
+                <div class="note-top">
+                    <div class="note-header">
+                        <span class="note-tag">Category</span>
+                        <span class="note-date">Month Year</span>
                     </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">The 10 commands you'll actually use every day.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">03</span>
-                </a>
+                    <h3 class="note-title">A Third Note</h3>
+                </div>
+                <div class="note-bottom">
+                    <p class="note-preview">Short description here.</p>
+                    <span class="note-read">Read →</span>
+                </div>
+                <span class="note-number">03</span>
+            </a>
 
-                <a href="#" class="note-card">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Reflection</span>
-                            <span class="note-date">November 2025</span>
-                        </div>
-                        <h3 class="note-title">How I Pick What to Work On</h3>
+            <!-- Regular note — add a 4th to fill the grid row -->
+            <a href="#" class="note-card">
+                <div class="note-top">
+                    <div class="note-header">
+                        <span class="note-tag">Category</span>
+                        <span class="note-date">Month Year</span>
                     </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">A loose framework for deciding between classes, projects, and side interests.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">04</span>
-                </a>
+                    <h3 class="note-title">A Fourth Note</h3>
+                </div>
+                <div class="note-bottom">
+                    <p class="note-preview">Short description here.</p>
+                    <span class="note-read">Read →</span>
+                </div>
+                <span class="note-number">04</span>
+            </a>
 
-                <a href="#" class="note-card">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Data</span>
-                            <span class="note-date">October 2025</span>
-                        </div>
-                        <h3 class="note-title">Making Charts That Actually Say Something</h3>
-                    </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">Most dashboards are decoration. Here's how to make yours useful.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">05</span>
-                </a>
-
-                <a href="#" class="note-card">
-                    <div class="note-top">
-                        <div class="note-header">
-                            <span class="note-tag">Books</span>
-                            <span class="note-date">September 2025</span>
-                        </div>
-                        <h3 class="note-title">Five Books That Changed How I Think</h3>
-                    </div>
-                    <div class="note-bottom">
-                        <p class="note-preview">Not a reading list — just the ones that stuck.</p>
-                        <span class="note-read">Read &rarr;</span>
-                    </div>
-                    <span class="note-number">06</span>
-                </a>
-
-            </div>
-        </section>
+        </div>
 
         <footer>
             <p>&copy; 2026 Your Name</p>
         </footer>
+
     </div>
 
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
     <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/dark-mode.js"></script>
 </body>
 </html>
